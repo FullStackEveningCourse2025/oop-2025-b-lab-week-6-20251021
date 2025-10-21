@@ -12,6 +12,7 @@ namespace oop_2025_b_lab_week_6_20251021.Models
         private const int OrangePrice = 25;   // 25 pence
         public static void Run()
         {
+            Console.WriteLine("Simple Checkout System\n");
             List<string> items = new List<string> { "Apple", "Apple", "Orange", "Apple" };
 
             // Calculate total cost
@@ -24,9 +25,7 @@ namespace oop_2025_b_lab_week_6_20251021.Models
             Console.WriteLine($"Scanned items: {string.Join(", ", items)}");
             Console.WriteLine($"Total cost: {totalCostFormatted}");
 
-            // Pause the console window
-            Console.WriteLine("\nPress any key to exit...");
-            Console.ReadKey();
+            
         }
 
         static int CalculateTotalCost(List<string> items)
